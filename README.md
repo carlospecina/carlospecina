@@ -33,8 +33,6 @@ flowchart LR
 ## Projects
 
 - **[paep](https://github.com/carlospecina/paep):** exam training app with timed simulations and error review. Built to solve a real, urgent need.
-- **[Four of a Kind](https://github.com/RobertoCarlos11/CSC-Four-of-a-Kind-Backend-Testing):** accessible stadium navigation for Monterrey 2026. Team project; I worked on the graph and route planning.
-- **Coming next:** SAP–MES serial number traceability, an open example with fictional data.
 
 ## Let's talk
 
