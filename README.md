@@ -14,7 +14,7 @@ I lead digital transformation and AI adoption in manufacturing, from the shop fl
 
 ## How I work
 
-​```mermaid
+```mermaid
 flowchart LR
     A["Shop floor<br/>MES, labels, mobile"] <--> B["Integration<br/>REST APIs, EDI"]
     B <--> C["ERP<br/>SAP"]
