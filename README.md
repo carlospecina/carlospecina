@@ -20,7 +20,7 @@ flowchart LR
     B <--> C["ERP<br/>SAP"]
     C --> D["Decisions<br/>data and applied AI"]
     D -.-> A
-​```
+```
 
 **Understand** the process with its users → **build** the solution → **integrate** it → **train** the people who use it.
 
