@@ -4,14 +4,6 @@
 
 I lead digital transformation and AI adoption in manufacturing, from the shop floor to the ERP.
 
-| Before | After |
-| :--- | :--- |
-| 1–2 months to deliver a development | **About 1 week**, testing included |
-| 1–3 days to respond to an incident | **Immediate** response |
-| Heavy reliance on external consulting | **Over 80% less** annual spend |
-
-<sub>Team results I helped drive as SAP Analyst.</sub>
-
 ## How I work
 
 ```mermaid
