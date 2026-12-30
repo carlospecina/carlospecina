@@ -4,6 +4,8 @@
 
 I lead digital transformation and AI adoption in manufacturing, from the shop floor to the ERP.
 
+**[See my work in a 3D portfolio →](https://carlospecina.github.io)**
+
 ## How I work
 
 ```mermaid
